@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin: 10px;
+}
+
+#memoryUsage {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* Start Button Section */
+#startButton {
+  background-color: rgb(61, 236, 61);
+  border-color: rgb(61, 236, 61);
+  border-radius: 10px;
+  color: white;
+}
+#stopButton {
+  background-color: rgb(255, 0, 0);
+  border-color: rgb(255, 0, 0);
+  border-radius: 10px;
+  color: white;
+}
+
+#restButton {
+  background-color: rgb(15, 0, 220);
+  border-color: rgb(15, 0, 220);
+  border-radius: 10px;
+  color: white;
+}
+
+#startButton,
+#stopButton,
+#restButton:hover {
+  cursor: pointer;
+}
